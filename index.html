@@ -1,0 +1,772 @@
+﻿<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>枯堡绿墟 · Witherburg Verdant Ruin</title>
+
+  <meta name="description" content="《枯堡绿墟》原创奇幻世界设计作品展示站" />
+
+  <link rel="preconnect" href="https://miaoda.feishu.cn" />
+  <link rel="stylesheet" href="https://miaoda.feishu.cn/fonts/css2?family=ZCOOL+QingKe+HuangYou&family=Noto+Serif+SC:wght@600;700;900&display=swap" />
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    /* 隐藏平台内置评论浮层（其右下角自带「豆包 AI 生成」角标） */
+    #miaoda-html-comment {
+      display: none !important;
+      visibility: hidden !important;
+      opacity: 0 !important;
+    }
+  </style>
+</head>
+<body>
+  <!-- 星空背景由 CSS 生成，学生可在 styles.css 里改 .stars -->
+  <div class="stars" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <a class="logo" href="#top">
+      <img id="siteLogo" src="assets/placeholders/logo-nav.png" alt="枯堡绿墟 Logo" />
+    </a>
+    <nav aria-label="主导航">
+      <a href="#world">世界架构</a>
+      <a href="#scenes">场景设计</a>
+      <a href="#characters">角色设计</a>
+      <a href="#camp">角色营地</a>
+      <a href="#video">宣传视频</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- ============ HERO / 首屏 ============ -->
+    <section class="hero">
+      <div class="hero-bg" id="heroBg" aria-hidden="true"></div>
+      <div class="hero-petals" aria-hidden="true"></div>
+
+      <div class="hero-actions">
+        <a class="btn primary" href="#world">进入世界</a>
+        <a class="btn ghost" href="#video">播放宣传片</a>
+      </div>
+      <p class="scroll-hint">向下滚动探索 ↓</p>
+    </section>
+
+    <!-- ============ 01 世界架构 ============ -->
+    <section id="world" class="section">
+      <div class="section-head">
+        <!-- 标题头：学生可通过「UI 设置」上传自己的头图 -->
+        <div class="section-banner" id="bannerWorld">
+          <img src="assets/placeholders/banner-world-new.jpg" alt="世界架构标题头图" />
+          <div class="banner-shade"></div>
+          <div class="banner-title">
+            <span class="num">01</span>
+            <h2>世界架构</h2>
+            <p>枯堡绿墟 · Witherburg Verdant Ruin</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="world-grid">
+        <div class="world-text">
+          <p class="world-summary">《枯堡绿墟》是一座被藤蔓与苔藓重新占领的中世纪废墟：坍塌的古堡、残墙与古林交织，废弃的石缝里长出新的生态，遗迹中栖息着天使、女巫、灵猫、法师、游猎者与林间异兽。</p>
+
+          <p class="world-keywords-label">世界关键词</p>
+          <div class="world-keywords">
+            <span>废墟领主</span><span>古堡幸存者</span><span>毁灭·重生</span><span>植引术法者</span>
+          </div>
+          <p class="world-points-hint">想加自己的关键词？复制上面任意一行 <code>&lt;span&gt;</code> 即可。</p>
+
+          <div class="world-dims">
+            <details class="world-dim" open>
+              <summary><strong>地理</strong>：世界长什么样？</summary>
+              <div class="world-dim-body">
+                <p>废墟由四片区域构成：东北魔龙废墟，焦土龙骨与暗红能量盘踞，是整片世界的黑暗源头；中央古树聚落，参天巨树托起层层树屋与悬空栈道，是幸存者最大的庇护所；东南湿地沼泽，紫蓝水面散落高脚木桩屋，是渔猎与水路交易的水乡；西北古堡废墟临水而立，残存哥特塔楼与半破礼拜堂，为废墟领主据点。</p>
+              </div>
+            </details>
+            <details class="world-dim" open>
+              <summary><strong>生物</strong>：谁生活在这里？</summary>
+              <div class="world-dim-body">
+                <p>智慧族群分为人类定居者、野外游猎部族与死灵术士；原生生物有墟林牡鹿、石墙栖羽鸟、双尾树猫与墟林隐精灵等。人类与植被共生，借藤蔓、苔藓构筑屏障；隐精灵守护废墟自然生态，与核心敌对的墟蚀暗魔龙完全对立。</p>
+              </div>
+            </details>
+            <details class="world-dim" open>
+              <summary><strong>文化</strong>：人们如何生活？</summary>
+              <div class="world-dim-body">
+                <p>实行废墟领主制，幸存者以残存塔楼为据点，分据小领地城邦，时而结盟、时而冲突；植引术法者受人尊敬，担任谋士与守护者。住民居于清理出的塔楼、回廊与地窖，穿粗麻皮革、配藤蔓饰物，以开垦农田、林间狩猎与渔猎为生；审美延续中世纪哥特，题材是废墟与草木重生，壁画残塔大树，残破雕像缀满鲜花藤蔓。</p>
+              </div>
+            </details>
+            <details class="world-dim" open>
+              <summary><strong>物理 / 魔法</strong>：世界如何运转？</summary>
+              <div class="world-dim-body">
+                <p>中低魔世界，重力遵循现实法则；灾变残留的土壤肥力极强，植物生长速度远超常世，古堡地下留有灾变遗留的不稳定裂隙。魔法体系名为“植引术”，源于植物与生俱来的生命潜能，术者作为引导者操控植物：普通术者催生小草野花、安抚躁动藤蔓；强大术者可令藤蔓缠绕、巨枝伸展、树根破土筑障，调动整片森林。</p>
+              </div>
+            </details>
+            <details class="world-dim" open>
+              <summary><strong>信仰</strong>：人们相信什么？</summary>
+              <div class="world-dim-body">
+                <p>信仰废墟与重生崇拜：既怀念古堡时代的辉煌，也敬畏吞噬一切的新生自然，植引术法者被视作大地意志的传话人。传说古堡王国因傲慢招致灾变，大地复苏、草木前来“治愈”这片破碎之地，植引术便是大地赠予幸存者的礼物。禁忌：不可肆意毁坏植被，也不能放任藤蔓吞没古堡根基；死亡归于泥土，化作滋养草木的养分，毁灭与重生循环往复。</p>
+              </div>
+            </details>
+            <details class="world-dim" open>
+              <summary><strong>人物设定</strong>：主要角色与族群？</summary>
+              <div class="world-dim-body">
+                <p>普通幸存者是没有魔法天赋的灾变后裔，数量最多，依凭据点生活、受术法者庇护；植引术法者常驻古树聚落，分治愈一脉与大规模攻防一脉；死灵术士可召唤并融合亡灵战士，但本体较为脆弱；野外游猎部族亲近原生生物，通晓兽语，召唤动物协同游猎与捕猎。</p>
+              </div>
+            </details>
+          </div>
+          <p class="world-points-hint">点每个维度可展开详细内容；想加自己的维度？复制任意一组 <code>&lt;details&gt;</code> 即可。</p>
+        </div>
+
+        <figure class="media-card lightbox-item">
+          <img src="assets/placeholders/world-kv.jpg" alt="概念世界主视觉kv" />
+          <figcaption>概念世界主视觉kv · 点图可放大</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ============ 02 场景设计 ============ -->
+    <section id="scenes" class="section">
+      <div class="section-head">
+        <div class="section-banner" id="bannerScenes">
+          <img src="assets/placeholders/banner-scenes-new.jpg" alt="场景设计标题头图" />
+          <div class="banner-shade"></div>
+          <div class="banner-title">
+            <span class="num">02</span>
+            <h2>场景设计</h2>
+            <p>残垣衔绿，废墟成境</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- 世界地图总览：仅手绘古地图在外展示，另两张视角全图收入点击后的查看器切换 -->
+      <div class="gallery map-single">
+        <figure class="card lightbox-item map-feature"
+          data-desc="古旧羊皮纸质感的手绘世界地图，罗盘指北，哥特大教堂残垣、巨树聚落、紫蓝水泽与栈道高脚屋按方位铺开，纸面泛黄做旧。点击后可在查看器内切换 3D 鸟瞰全景图与斜俯视世界全图。"
+          data-keywords="羊皮纸 / 手绘 / 古地图"
+          data-behind-label="其他视角地图"
+          data-behind="查看器内另附 3D 鸟瞰全景图与斜俯视世界全图，点击缩略图即可切换主图。"
+          data-behind-imgs="assets/placeholders/map-2.jpg,assets/placeholders/map-3.jpg">
+          <img src="assets/placeholders/map-1.jpg" alt="羊皮纸手绘世界地图" />
+          <figcaption><span>地图 01</span><small>羊皮纸手绘古地图 · 另含 2 张视角全图</small></figcaption>
+          <span hidden>
+            <img src="assets/placeholders/map-2.jpg" alt="3D 鸟瞰世界全景图" />
+            <img src="assets/placeholders/map-3.jpg" alt="斜俯视世界全图" />
+          </span>
+        </figure>
+      </div>
+
+      <div class="gallery scene-mosaic">
+        <figure class="card lightbox-item" id="scene-1"
+          data-desc="参天巨树之间错落着苔藓覆盖的木屋树屋，悬空木栈道与绳桥相连，山间飞瀑汇入清溪，翠绿蕨叶与野花点缀，是古树聚落的栖息腹地。"
+          data-keywords="古树聚落 / 树屋 / 飞瀑"
+          data-behind="以巨树与木屋为骨架，叠加悬空栈道、绳桥与飞瀑溪流，用蕨叶花丛与柔和自然光统一翠绿色调。"
+          data-behind-imgs="assets/placeholders/behind-1.jpg,assets/placeholders/behind-2.jpg,assets/placeholders/behind-3.jpg,assets/placeholders/behind-4.jpg">
+          <img src="assets/placeholders/scene-1.jpg" alt="古树聚落树屋飞瀑" />
+          <span hidden>
+            <img src="assets/placeholders/behind-1.jpg" alt="" />
+            <img src="assets/placeholders/behind-2.jpg" alt="" />
+            <img src="assets/placeholders/behind-3.jpg" alt="" />
+            <img src="assets/placeholders/behind-4.jpg" alt="" />
+          </span>
+          <figcaption><span>场景 01</span><small>古树聚落 · 树屋飞瀑</small></figcaption>
+        </figure>
+        <figure class="card lightbox-item" id="scene-2"
+          data-desc="紫蓝色浅水沼泽上，木屋高脚屋错落而立，木栈道沿水泽延伸，巨型紫蘑菇与发光水花生于岸边，薄雾与暮色笼罩。"
+          data-keywords="湿地沼泽 / 高脚屋 / 栈道"
+          data-behind="以水泽与高脚屋为主体，沿栈道布置紫蘑菇与发光植物，用粉紫到青蓝的暮色雾气统一画面。">
+          <img src="assets/placeholders/scene-2.jpg" alt="紫蓝沼泽栈道高脚屋" />
+          <figcaption><span>场景 02</span><small>紫蓝沼泽 · 栈道高脚屋</small></figcaption>
+        </figure>
+        <figure class="card lightbox-item" id="scene-3"
+          data-desc="被绿植覆盖的哥特式残垣与尖拱玫瑰窗爬满苔藓藤蔓，木梯栈道与小木屋嵌在石间，瀑布从残壁间跌落汇入清潭。"
+          data-keywords="哥特残垣 / 藤蔓 / 瀑布"
+          data-behind="先搭哥特残垣与尖拱轮廓，再叠加藤蔓苔藓、栈道木屋与垂落瀑布，用林间柔光营造废弃又生机的氛围。"
+          data-behind-imgs="assets/placeholders/behind-6.jpg">
+          <img src="assets/placeholders/scene-3.jpg" alt="哥特残垣绿瀑幽林" />
+          <span hidden><img src="assets/placeholders/behind-6.jpg" alt="" /></span>
+          <figcaption><span>场景 03</span><small>哥特残垣 · 绿瀑幽林</small></figcaption>
+        </figure>
+        <figure class="card lightbox-item" id="scene-4"
+          data-desc="焦黑龟裂的大地上横卧巨大古龙骨残骸，暗红熔岩裂纹与余火沿地面蔓延，枯树残墙与铁链环绕，远处龙群飞过，是世界的黑暗源头。"
+          data-keywords="魔龙废墟 / 龙骨 / 熔岩"
+          data-behind="以巨龙骨架与熔岩裂地为主体，叠加枯树铁链与远处飞龙，用暗红橙光与焦黑大地形成暗黑基调。"
+          data-behind-imgs="assets/placeholders/behind-8.jpg">
+          <img src="assets/placeholders/scene-4.jpg" alt="魔龙废墟龙骨熔岩" />
+          <span hidden><img src="assets/placeholders/behind-8.jpg" alt="" /></span>
+          <figcaption><span>场景 04</span><small>魔龙废墟 · 龙骨熔岩</small></figcaption>
+        </figure>
+        <figure class="card lightbox-item" id="scene-5"
+          data-desc="阳光穿透巨树冠盖，藤蔓木屋与露台层层叠叠，暖黄灯火沿栈道悬挂，溪瀑在苔藓圆石间流淌，花丛与蕨叶环绕。"
+          data-keywords="巨树聚落 / 暖光 / 溪瀑"
+          data-behind="以巨树与层叠木屋为核心，布置暖黄悬灯与溪瀑溪流，用穿林光斑与花丛蕨叶烘托温暖栖息感。">
+          <img src="assets/placeholders/scene-5.jpg" alt="巨树聚落暖光树屋" />
+          <figcaption><span>场景 05</span><small>巨树聚落 · 暖光树屋</small></figcaption>
+        </figure>
+        <figure class="card lightbox-item" id="scene-6"
+          data-desc="高耸的哥特教堂残垣矗立，巨型玫瑰窗与尖拱爬满青苔紫花，木栈道与悬灯连接残壁，飞瀑垂落，白鸟穿行于绿意之间。"
+          data-keywords="玫瑰窗 / 残垣 / 飞瀑"
+          data-behind="以教堂玫瑰窗与尖拱为视觉中心，叠加藤蔓紫花、栈道悬灯与垂落飞瀑，用穿行白鸟增强空间生气。"
+          data-behind-imgs="assets/placeholders/behind-7.jpg">
+          <img src="assets/placeholders/scene-6.jpg" alt="教堂玫瑰窗墟境" />
+          <span hidden><img src="assets/placeholders/behind-7.jpg" alt="" /></span>
+          <figcaption><span>场景 06</span><small>教堂玫瑰窗 · 墟境</small></figcaption>
+        </figure>
+        <figure class="card lightbox-item" id="scene-7"
+          data-desc="紫雾弥漫的水泽上，高脚木屋立于浅水，石拱门与石像立于岸畔，萤光水母般的光点漂浮，巨型蘑菇与紫草丛生。"
+          data-keywords="紫雾水泽 / 萤光 / 高脚屋"
+          data-behind="以紫雾水泽与高脚屋为主体，布置石拱石像、漂浮萤光与紫丛蘑菇，用朦胧薄雾统一幽紫氛围。"
+          data-behind-imgs="assets/placeholders/behind-5.jpg">
+          <img src="assets/placeholders/scene-7.jpg" alt="紫雾水泽萤光高脚屋" />
+          <span hidden><img src="assets/placeholders/behind-5.jpg" alt="" /></span>
+          <figcaption><span>场景 07</span><small>紫雾水泽 · 萤光高脚屋</small></figcaption>
+        </figure>
+        <figure class="card lightbox-item" id="scene-8"
+          data-desc="暮霞粉紫天光下，茅草木屋与木栈道临水而建，巨型粉紫蘑菇立于岸侧，薄雾尽头远处古堡塔楼隐约可见，萤火点点。"
+          data-keywords="暮霞沼泽 / 紫菇 / 远堡"
+          data-behind="以暮霞天光与临水木屋为基调，布置粉紫蘑菇、栈道与远处隐约古堡，用萤火光点烘托暮色氛围。">
+          <img src="assets/placeholders/scene-8.jpg" alt="暮霞沼泽紫菇远堡" />
+          <figcaption><span>场景 08</span><small>暮霞沼泽 · 紫菇远堡</small></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ============ 03 角色设计 ============ -->
+    <section id="characters" class="section">
+      <div class="section-head">
+        <div class="section-banner" id="bannerCharacters">
+          <img src="assets/placeholders/banner-characters-new.jpg" alt="角色设计标题头图" />
+          <div class="banner-shade"></div>
+          <div class="banner-title">
+            <span class="num">03</span>
+            <h2>角色设计</h2>
+            <p>角色立绘、三视图或设定稿都可以放这里。</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- 角色全家福：全体角色群像合照 -->
+      <figure class="media-card char-overview lightbox-item" data-desc="全体角色在云端废墟前的群像合照：天使拉弓居中，法师、女巫、冒险者、红龙、灵猫、栖羽鸟、牡鹿、幼鹿与小天使童子齐聚。">
+        <img src="assets/placeholders/group-1.jpg" alt="角色全家福 · 全员群像" />
+        <figcaption>角色全家福 · 全员群像（动态拉弓版）</figcaption>
+      </figure>
+
+      <!-- 角色全家福：月夜镜中群像 -->
+      <figure class="media-card char-overview lightbox-item" data-desc="月夜水天宝镜中的群像：法师在镜前抚镜，镜内女巫、天使、冒险者、灵猫、栖羽鸟、牡鹿、幼鹿与小天使童子齐聚。">
+        <img src="assets/placeholders/group-2.jpg" alt="角色全家福 · 月夜镜中群像" />
+        <figcaption>角色全家福 · 月夜镜中群像</figcaption>
+      </figure>
+
+      <!-- 角色关系图：明确羁绊 · 同盟协作 · 魔龙敌对 -->
+      <figure class="media-card char-overview lightbox-item" data-desc="角色关系图：魔龙为敌对核心，与其余所有生物为敌；劳伦与莫甘为师徒兼救治之恩，塞莱斯特受皮普微光引路，西尔万与雷恩侦察传信，赫恩与普里姆罗兹亲子相依。图例：红色敌对、黄色师承与救治、青色相伴引路传信、绿色亲子相依。">
+        <img src="assets/placeholders/relation-1.jpg" alt="角色关系图" />
+        <figcaption>角色关系图 · 明确羁绊 · 同盟协作 · 魔龙敌对，点击可放大</figcaption>
+      </figure>
+
+      <!-- 点卡片打开角色详情：上方可切换多张图（立绘/三视图），右侧六个信息按钮可点开查看 -->
+      <div class="gallery grid-3">
+        <figure class="card portrait char-card"
+          data-behind="天使劳伦的设定稿与细节：含厚涂拉弓姿态立绘、四视图设定稿、3D 立绘与武器配饰拼图。"
+          data-behind-imgs="assets/placeholders/angel-behind-1.jpg,assets/placeholders/angel-behind-2.jpg,assets/placeholders/angel-behind-3.jpg">
+          <div class="char-img-wrap">
+            <img src="assets/placeholders/angel-portrait.jpg" alt="天使劳伦立绘" />
+            <span class="role-badge">天使 · 劳伦</span>
+          </div>
+          <figcaption><span>劳伦 Laurent</span><small>圣光治疗 · 守护安抚</small></figcaption>
+          <template class="char-detail-data">
+            <div class="char-image" data-label="角色立绘" data-src="assets/placeholders/angel-portrait.jpg"></div>
+            <div class="char-image" data-label="三视图" data-src="assets/placeholders/angel-turnaround.jpg"></div>
+            <div class="char-field" data-label="身份定位">队伍中的圣光治疗者，偏守护与安抚，不承担主攻手职责；曾出手救治过冒险者。</div>
+            <div class="char-field" data-label="性格特点">沉静、温和，习惯先观察队伍状态再出手。面对受惊的动物、幼崽和灵体时会放轻动作，尽量用光暖平复对方情绪；不主动挑起战斗，只在同伴或林苑生物受威胁时展开防护。</div>
+            <div class="char-field" data-label="外形特征">棕色短发发尾偏蓝，脑后侧编小辫；戴金月桂冠，头后有浅金光环；生白色羽翼。</div>
+            <div class="char-field" data-label="种族">天使 · 守望一族</div>
+            <div class="char-field" data-label="性别">男</div>
+            <div class="char-field" data-label="技能">圣光治疗：以星杖引导柔和白光，愈合外伤、缓解疲惫与惊惧；净化安抚：驱散附着在生物身上的低阶腐朽气息，安抚失控的林苑灵体；轻量防护：展开小型光盾或光翼屏障，抵挡一次冲击；植被亲和：仅辅助催发小片草药与藤叶，不发动大规模攻击性植物。</div>
+            <div class="char-field" data-label="武器">手持金五角星短杖，另携月桂大弓；星杖引导白光愈合，月桂弓主要用于牵制和保护，不具备强攻击法术。</div>
+            <div class="char-field" data-label="服饰细节">白蓝希腊式短袍，斜挎白披肩，配蓝袖套、腕带、黑金手套与金回纹臂环。</div>
+            <div class="char-field" data-label="名字含义">Laurent 源自拉丁语“月桂”，对应月桂冠、荣誉与神圣冠饰。</div>
+            <div class="char-color-card" data-label="角色色卡">
+              <div class="char-color" data-name="圣辉白" data-value="#eef1f6"></div>
+              <div class="char-color" data-name="圣光金" data-value="#d8b46a"></div>
+              <div class="char-color" data-name="月桂蓝" data-value="#2b3f8f"></div>
+              <div class="char-color" data-name="绒羽灰" data-value="#b8bcc8"></div>
+            </div>
+            <div class="char-material" data-label="材质与纹理">短袍为柔光织料，披肩垂坠自然，羽翼羽毛蓬松有层次，金饰为哑光金属，整体光感柔和不刺眼。</div>
+            <div class="char-pattern" data-label="角色纹样">臂环为金回纹（希腊回纹）装饰，月桂冠与叶纹弓身呼应守护与荣誉意象。</div>
+            <div class="char-slogan">废墟之上，仍有值得守护的微光。</div>
+            <div class="char-voice" data-label="角色声音" data-src="assets/characters/voice.mp3"></div>
+          </template>
+          <span hidden>
+            <img src="assets/placeholders/angel-turnaround.jpg" alt="" />
+            <img src="assets/placeholders/angel-behind-1.jpg" alt="" />
+            <img src="assets/placeholders/angel-behind-2.jpg" alt="" />
+            <img src="assets/placeholders/angel-behind-3.jpg" alt="" />
+          </span>
+        </figure>
+        <figure class="card portrait char-card"
+          data-behind="死灵女巫莫甘的设定稿与细节：女巫帽铅笔草图、四视设定稿与服饰配饰拆解、月牙藤枝坐骑概念稿。"
+          data-behind-imgs="assets/placeholders/witch-behind-1.jpg,assets/placeholders/witch-behind-2.jpg,assets/placeholders/witch-behind-3.jpg">
+          <div class="char-img-wrap">
+            <img src="assets/placeholders/witch-portrait.jpg" alt="死灵女巫莫甘立绘" />
+            <span class="role-badge">死灵女巫 · 莫甘</span>
+          </div>
+          <figcaption><span>莫甘 Moonthorn</span><small>亡灵召唤 · 暮色诅咒</small></figcaption>
+          <template class="char-detail-data">
+            <div class="char-image" data-label="角色立绘" data-src="assets/placeholders/witch-portrait.jpg"></div>
+            <div class="char-image" data-label="三视图" data-src="assets/placeholders/witch-turnaround.jpg"></div>
+            <div class="char-field" data-label="身份定位">墟林暮色中的死灵女巫，掌握亡灵召唤与南瓜灯火系法术；原处法师的师傅，与猫咪、魔龙并无相伴关系。</div>
+            <div class="char-field" data-label="性格特点">外表沉静神秘，语调平缓，不刻意狰狞。她与废墟中的亡灵和旧物记忆沟通，对腐烂、枯骨和暮色灵体熟悉，但并不以屠杀为乐；亲近黑猫与夜间发光植物。</div>
+            <div class="char-field" data-label="外形特征">紫粉长卷发，发尾蓝紫，粉色眼眸；深蓝黑尖顶女巫帽配粉紫帽檐，帽上有粉色眼形宝石与粉蝴蝶；每侧耳戴一只蓝金水滴耳坠，配黑色颈圈与腕饰；脚穿黑色尖头交叉细带高跟鞋。</div>
+            <div class="char-field" data-label="种族">人类 · 死灵术一脉</div>
+            <div class="char-field" data-label="性别">女</div>
+            <div class="char-field" data-label="技能">骷髅南瓜灯：召唤南瓜形骷髅灯火，可飘浮侦查、发射幽暗磷火，或在指定位置炸开形成暮色烟雾；亡灵召唤：唤醒废墟中的半透明枯骨残影、旧林苑守卫灵体，以藤蔓与残骨束缚敌人，亡灵呈枯骨虚影或半透明灵体，不表现为腐烂血肉怪物；暮色诅咒：削弱敌人行动力，使其视野变暗、脚步迟滞；亡灵沟通：读取墓地、断墙和古战场残留的片段记忆。</div>
+            <div class="char-field" data-label="武器">藤木法杖缠绿藤白花，杖顶银月牙；身侧可浮动发光小南瓜。</div>
+            <div class="char-field" data-label="坐骑">右侧弯曲的粗藤枝承托结构，深褐近黑木干缠少量绿藤、嫩叶、白花与尖刺；裙摆下方不外露粗木藤下弧、月牙下弧树枝或树干式多叉分枝，被裙摆遮挡的承托结构不外露。</div>
+            <div class="char-field" data-label="服饰细节">深蓝黑层叠长裙绣银白凯尔特结；黑色颈圈与腕饰；黑色尖头交叉细带高跟鞋，无脚踝绑带、蝴蝶结和粗跟。</div>
+            <div class="char-field" data-label="名字含义">Morgane 取自古法语与亚瑟传说中的女巫名，含秘境、海与幻惑之意。</div>
+            <div class="char-color-card" data-label="角色色卡">
+              <div class="char-color" data-name="夜幕蓝黑" data-value="#1a1f33"></div>
+              <div class="char-color" data-name="紫粉发梢" data-value="#c98fc9"></div>
+              <div class="char-color" data-name="银白绣线" data-value="#dfe4ee"></div>
+              <div class="char-color" data-name="月牙银" data-value="#c9d2e8"></div>
+            </div>
+            <div class="char-material" data-label="材质与纹理">长裙为垂坠暗色织料，帽檐与宝石带珐琅光泽，法杖藤木粗糙缠藤，金饰为哑光金属，整体暗色压得住、不发亮。</div>
+            <div class="char-pattern" data-label="角色纹样">裙身银白凯尔特结与女巫结刺绣，帽上粉色眼形宝石与粉蝴蝶为标志装饰，月牙与藤叶纹样呼应暮色与亡灵意象。</div>
+            <div class="char-slogan">亡者并非离去，只是换了一种方式留守。</div>
+            <div class="char-voice" data-label="角色声音" data-src="assets/characters/voice.mp3"></div>
+          </template>
+          <span hidden>
+            <img src="assets/placeholders/witch-turnaround.jpg" alt="" />
+            <img src="assets/placeholders/witch-behind-1.jpg" alt="" />
+            <img src="assets/placeholders/witch-behind-2.jpg" alt="" />
+            <img src="assets/placeholders/witch-behind-3.jpg" alt="" />
+          </span>
+        </figure>
+        <figure class="card portrait char-card"
+          data-behind="原初法师塞莱斯特的设定稿与细节：虬结黑木法杖缎带垂落版、立绘与服饰配饰色卡拆解拼图、横杖姿态立绘。"
+          data-behind-imgs="assets/placeholders/mage-behind-1.jpg,assets/placeholders/mage-behind-2.jpg,assets/placeholders/mage-behind-3.jpg">
+          <div class="char-img-wrap">
+            <img src="assets/placeholders/mage-portrait.jpg" alt="原初法师塞莱斯特立绘" />
+            <span class="role-badge">原初法师 · 塞莱斯特</span>
+          </div>
+          <figcaption><span>塞莱斯特 Celeste Mirrorrose</span><small>植物操控 · 水天宝镜</small></figcaption>
+          <template class="char-detail-data">
+            <div class="char-image" data-label="角色立绘" data-src="assets/placeholders/mage-portrait.jpg"></div>
+            <div class="char-image" data-label="三视图" data-src="assets/placeholders/mage-turnaround.jpg"></div>
+            <div class="char-field" data-label="身份定位">掌握植物术法与水天宝镜的原初法师，队伍中的攻防核心之一；死灵女巫莫甘是她的师傅。</div>
+            <div class="char-field" data-label="性格特点">冷静克制，思虑周密，习惯先判断法术是否会伤及废墟植被与林苑生物。说话简短准确，对先天植物亲和者有辨识力。</div>
+            <div class="char-field" data-label="外形特征">浅薰衣草银紫长发，画面右侧有一条巨大螺旋卷马尾；黑色尖刺冠冕配白玫瑰与黑缎带，肩部黑色毛领；白长袍配深蓝内衬与金边，胸前系深蓝蝴蝶结；黑荷叶边短裙、黑袜、灰蓝高跟短靴与黑手套；身后独立悬浮一面水天宝镜。</div>
+            <div class="char-field" data-label="种族">人类 · 原初法师一脉</div>
+            <div class="char-field" data-label="性别">女相中性</div>
+            <div class="char-field" data-label="技能">植物操控：催动大规模藤蔓、树枝与根系，可缠绕敌人、构筑土墙木障、拉起藤网保护同伴，也能让断根复苏、修补被破坏的林苑植被；水天宝镜：悬浮的蓝宝石宝镜可反射攻击与法术，映照幻象、隐藏路径和古代残留记忆，镜面可用于远距离探知，也能短暂储存光或水元素；原初亲和：与废墟古树、藤蔓和灵脉联系较强，能辨认可利用的自然通路。</div>
+            <div class="char-field" data-label="武器">虬结黑木法杖，银白羽翼环绕深蓝晶盘，杖身嵌红蓝宝石，垂浅蓝与暗紫缎带；身后另有独立悬浮的水天宝镜。</div>
+            <div class="char-field" data-label="服饰细节">白长袍配深蓝内衬与金边，胸前深蓝蝴蝶结；黑荷叶边短裙、黑色长袜、灰蓝高跟短靴与黑手套，肩部黑色毛领。</div>
+            <div class="char-field" data-label="名字含义">Celeste 拉丁语“天空的、神圣的”，对应蓝宝镜、银紫长发与洁净法袍；Mirrorrose 取“镜玫瑰”，呼应冠冕白玫瑰与身后的水天宝镜。</div>
+            <div class="char-color-card" data-label="角色色卡">
+              <div class="char-color" data-name="素袍白" data-value="#f0eef0"></div>
+              <div class="char-color" data-name="宝镜深蓝" data-value="#2b3f8f"></div>
+              <div class="char-color" data-name="冠冕黑" data-value="#1d1d22"></div>
+              <div class="char-color" data-name="银灰" data-value="#b9bcc4"></div>
+              <div class="char-color" data-name="饰边金" data-value="#c9a25a"></div>
+              <div class="char-color" data-name="薰衣草紫" data-value="#c9b8d8"></div>
+            </div>
+            <div class="char-material" data-label="材质与纹理">法袍为柔光织料，毛领蓬松有层次，羽翼为哑光银白羽毛，宝镜宝石通透带珐琅光泽，黑木法杖纹理虬结。</div>
+            <div class="char-pattern" data-label="角色纹样">冠冕黑尖刺配白玫瑰黑缎带，袍缘金边衬深蓝内衬，宝镜金环与星芒装饰呼应天空与镜象意象。</div>
+            <div class="char-slogan">先护林苑生机，再以宝镜反制来犯。</div>
+            <div class="char-voice" data-label="角色声音" data-src="assets/characters/voice.mp3"></div>
+          </template>
+          <span hidden>
+            <img src="assets/placeholders/mage-turnaround.jpg" alt="" />
+            <img src="assets/placeholders/mage-behind-1.jpg" alt="" />
+            <img src="assets/placeholders/mage-behind-2.jpg" alt="" />
+            <img src="assets/placeholders/mage-behind-3.jpg" alt="" />
+          </span>
+        </figure>
+        <figure class="card portrait char-card"
+          data-behind="古树灵猫乌姆的动态姿态与配饰特写：站姿、伸懒腰两种姿态，以及颈间绿宝石吊坠特写。"
+          data-behind-imgs="assets/placeholders/cat-behind-1.jpg,assets/placeholders/cat-behind-2.jpg,assets/placeholders/cat-behind-3.jpg">
+          <div class="char-img-wrap">
+            <img src="assets/placeholders/cat-portrait.jpg" alt="古树灵猫乌姆立绘" />
+            <span class="role-badge">古树灵猫 · 乌姆</span>
+          </div>
+          <figcaption><span>乌姆 Emeraldveil</span><small>潜行向导 · 废墟伪装</small></figcaption>
+          <template class="char-detail-data">
+            <div class="char-image" data-label="角色立绘" data-src="assets/placeholders/cat-portrait.jpg"></div>
+            <div class="char-image" data-label="三视图" data-src="assets/placeholders/cat-turnaround.jpg"></div>
+            <div class="char-field" data-label="身份定位">废墟与丛林间的潜行向导，同时是女巫身边的灵猫。</div>
+            <div class="char-field" data-label="性格特点">警觉、安静，喜欢趴在断墙、树根和高处观察环境；对陌生对象先隐匿试探，确认安全后才靠近；行动几乎无声，擅长从阴影、石缝和藤叶间穿过。</div>
+            <div class="char-field" data-label="外形特征">纯黑短毛，单条黑色短尾，尾尖也为黑色；尾巴浅色只是灰黑毛发反光，不是白色或灰色尾尖；绿色眼睛；颈间系青绿色缎带蝴蝶结，中央嵌绿宝石胸针；背后有苔藓小叶围成的绿色披风轮廓，披风点缀小粉花，头顶附近停一只蓝蝴蝶。</div>
+            <div class="char-field" data-label="种族">古树灵猫 · 丛林灵族</div>
+            <div class="char-field" data-label="性别">雌</div>
+            <div class="char-field" data-label="技能">废墟丛林伪装：融入石墙阴影、苔藓、落叶和暗色灌木，毛发与环境边缘自然贴合；无声潜行：负责探路、绕开陷阱和危险亡灵，先确认通路再让队伍通过；危险预警：弓背、摆尾或炸毛提示附近有伏击、腐灵或不稳定废墟结构；灵宠协作：配合女巫寻找旧物、药草和藏匿的南瓜灯火，本身不正面战斗。</div>
+            <div class="char-field" data-label="配饰">青绿色缎带蝴蝶结与绿宝石胸针、卷藤、蓝蝴蝶，披一件不紧身的粉花苔藓披风。</div>
+            <div class="char-field" data-label="服饰细节">苔藓披风松软垂落，小叶围成披风轮廓，点缀小粉花，背视图不露耳朵，整体贴合废墟丛林的隐蔽色调。</div>
+            <div class="char-field" data-label="名字含义">Umbra 拉丁语“暗影”，对应纯黑毛发与隐匿行踪。</div>
+            <div class="char-color-card" data-label="角色色卡">
+              <div class="char-color" data-name="绒毛黑" data-value="#232428"></div>
+              <div class="char-color" data-name="苔藓绿" data-value="#5a7a4f"></div>
+              <div class="char-color" data-name="花粉" data-value="#d9a7b8"></div>
+              <div class="char-color" data-name="宝石绿" data-value="#3f8a6a"></div>
+            </div>
+            <div class="char-material" data-label="材质与纹理">短毛蓬松有灰黑柔光，披风如苔藓织料，藤饰柔韧，缎带带丝缎光泽，整体轻便适合潜行。</div>
+            <div class="char-pattern" data-label="角色纹样">披风上粉花与卷藤纹样，搭配绿宝石胸针，是灵猫的识别标志。</div>
+            <div class="char-slogan">藏进废墟的影子，就没人能找到我。</div>
+            <div class="char-voice" data-label="角色声音" data-src="assets/characters/voice.mp3"></div>
+          </template>
+          <span hidden>
+            <img src="assets/placeholders/cat-turnaround.jpg" alt="" />
+            <img src="assets/placeholders/cat-behind-1.jpg" alt="" />
+            <img src="assets/placeholders/cat-behind-2.jpg" alt="" />
+            <img src="assets/placeholders/cat-behind-3.jpg" alt="" />
+          </span>
+        </figure>
+        <figure class="card portrait char-card"
+          data-behind="西尔万与灵猫、牡鹿、幼鹿、栖羽鸟在废墟间同行的场景，展示他与林苑动物的亲和联络。"
+          data-behind-imgs="assets/placeholders/rover-behind-1.jpg">
+          <div class="char-img-wrap">
+            <img src="assets/placeholders/rover-portrait.jpg" alt="野外游猎者西尔万立绘" />
+            <span class="role-badge">野外游猎者 · 西尔万</span>
+          </div>
+          <figcaption><span>西尔万 the Rover</span><small>先锋剑士 · 林苑联络</small></figcaption>
+          <template class="char-detail-data">
+            <div class="char-image" data-label="角色立绘" data-src="assets/placeholders/rover-portrait.jpg"></div>
+            <div class="char-field" data-label="身份定位">荒野与废墟间的游猎者，先锋剑士，也是林苑动物与人之间的联络者。</div>
+            <div class="char-field" data-label="性格特点">外向但不多话，习惯走在队伍前方观察地形；能听懂林苑动物的情绪与示意，对鹿、鸟、猫等生物有天然亲和力；行动果断，遇到威胁时会先把同伴和动物护到身后。</div>
+            <div class="char-field" data-label="外形特征">银白凌乱分层短发，太阳穴小辫系红色细丝带，脑后低位小辫垂红丝带；浅金眼睛，暖调小麦浅棕肤色；戴深棕宽檐帽，帽侧有银色太阳饰。</div>
+            <div class="char-field" data-label="种族">人类 · 野外游猎部族</div>
+            <div class="char-field" data-label="性别">男</div>
+            <div class="char-field" data-label="技能">巨大宝剑：以长剑进行重劈、格挡和开路，剑势偏旷野游猎风格，可砍断枯藤、碎石障碍；荆棘操控：催发地面荆棘与藤刺，形成绊索、尖刺屏障或囚笼，限制敌人移动，也可让荆棘沿废墟墙面生长，掩护队伍转移；追踪沟通：辨认足迹、藤蔓折断痕迹和动物叫声，与林苑生物交换位置信息；野外生存：熟悉废墟路径、水源、可食用植物与危险巢穴。</div>
+            <div class="char-field" data-label="武器">背负巨大宽身银色宝剑；黑色皮带挂铜币、羽毛、骨饰与小皮袋。</div>
+            <div class="char-field" data-label="服饰细节">敞开白衬衫，棕色系带马甲，黑色皮带；修身黑裤、黑长靴，身后披深色破旧披风。</div>
+            <div class="char-field" data-label="名字含义">Sylvan 拉丁语“森林之人”，对应荒野游猎与林苑身份。</div>
+            <div class="char-color-card" data-label="角色色卡">
+              <div class="char-color" data-name="银白发" data-value="#dcd6cb"></div>
+              <div class="char-color" data-name="皮革棕" data-value="#6b5140"></div>
+              <div class="char-color" data-name="披风黑" data-value="#2b2b2f"></div>
+              <div class="char-color" data-name="丝带红" data-value="#a83a3a"></div>
+            </div>
+            <div class="char-material" data-label="材质与纹理">衬衫为棉麻质感，马甲与皮带有鞣革纹理，披风为破旧粗布带毛边，长剑为哑光银色金属，整体旷野风尘感。</div>
+            <div class="char-pattern" data-label="角色纹样">帽侧银色太阳饰，腰挂铜币、羽毛与骨饰，披风边缘带磨损破口，呼应游猎者身份。</div>
+            <div class="char-slogan">踏过枯藤碎石，为队伍寻出一条活路。</div>
+            <div class="char-voice" data-label="角色声音" data-src="assets/characters/voice.mp3"></div>
+          </template>
+          <span hidden>
+            <img src="assets/placeholders/rover-behind-1.jpg" alt="" />
+          </span>
+        </figure>
+        <figure class="card portrait char-card">
+          <div class="char-img-wrap">
+            <img src="assets/placeholders/bird-portrait.jpg" alt="栖羽鸟雷恩立绘" />
+            <span class="role-badge">栖羽鸟 · 雷恩</span>
+          </div>
+          <figcaption><span>雷恩 Wren Vinefeather</span><small>古路记忆 · 传信侦察</small></figcaption>
+          <template class="char-detail-data">
+            <div class="char-image" data-label="角色立绘" data-src="assets/placeholders/bird-portrait.jpg"></div>
+            <div class="char-image" data-label="三视图" data-src="assets/placeholders/bird-turnaround.jpg"></div>
+            <div class="char-field" data-label="身份定位">大陆原住民雀鸟，林苑与聚落之间的信使和侦察者，常与游猎者西尔万一同外出侦察、传递消息。</div>
+            <div class="char-field" data-label="性格特点">机敏、爱鸣叫，记性极好，记得废墟、树洞、水源和旧路的位置；对人类族群没有陌生感，是最早熟悉大陆变迁的生物之一。</div>
+            <div class="char-field" data-label="外形特征">小型雀鸟，鼠尾草灰绿头顶，奶米白脸颊与胸腹；浅灰绿到暗橄榄绿分层翅膀，深灰绿尾羽，炭灰爪趾，浅灰角质短喙，圆棕眼睛；常停在缠有绿藤苔藓的枯枝上。</div>
+            <div class="char-field" data-label="种族">林苑原生雀鸟 · 栖羽一族</div>
+            <div class="char-field" data-label="性别">中性偏雌</div>
+            <div class="char-field" data-label="技能">古路记忆：知晓大陆上古老兽道、林冠路径和废墟缺口，能带队伍避开死路；传信报信：在聚落、林苑据点和队伍之间传递短消息、小信物或警告信号；空中侦察：从高处观察亡灵、陷阱、敌对生物和可通行缺口，以不同叫声报警；原生感知：能察觉外来法术、腐灵气息和不稳定遗迹结构。</div>
+            <div class="char-field" data-label="武器">不持武器，以飞行、鸣叫和记忆能力承担侦察与传信。</div>
+            <div class="char-field" data-label="羽色细节">头顶鼠尾草灰绿，脸颊与胸腹奶米白，翅膀由浅灰绿过渡到暗橄榄绿，尾羽深灰绿，爪趾炭灰，喙为浅灰角质色。</div>
+            <div class="char-field" data-label="名字含义">Wren 古英语中的小型鸣禽鹪鹩，对应小巧雀鸟与灵动叫声；Vinefeather 取“藤羽”，呼应停栖的缠藤枯枝与层叠羽片。</div>
+            <div class="char-color-card" data-label="角色色卡">
+              <div class="char-color" data-name="胸腹米白" data-value="#eee6d6"></div>
+              <div class="char-color" data-name="鼠尾草绿" data-value="#8ea884"></div>
+              <div class="char-color" data-name="橄榄绿" data-value="#7d8a4e"></div>
+              <div class="char-color" data-name="灰绿" data-value="#5f7260"></div>
+              <div class="char-color" data-name="炭灰爪" data-value="#3a3a3c"></div>
+              <div class="char-color" data-name="藤枝棕" data-value="#8a6242"></div>
+            </div>
+            <div class="char-material" data-label="材质与纹理">腹部绒毛蓬松柔和，飞羽层次分明、呈哑光羽感，枯枝覆苔藓与细藤，整体光感温暖柔和。</div>
+            <div class="char-pattern" data-label="角色纹样">翅膀羽片由浅灰绿叠到暗橄榄绿，尾羽深灰绿，停栖的缠藤枯枝是栖羽鸟的识别标志。</div>
+            <div class="char-slogan">记住每一条旧路，替队伍探向前方。</div>
+            <div class="char-voice" data-label="角色声音" data-src="assets/characters/voice.mp3"></div>
+          </template>
+          <span hidden>
+            <img src="assets/placeholders/bird-turnaround.jpg" alt="" />
+          </span>
+        </figure>
+        <figure class="card portrait char-card"
+          data-behind="皮普的四视与翅膀、针织衣料、手足细节设定图及配色稿。"
+          data-behind-imgs="assets/placeholders/pip-behind-1.jpg">
+          <div class="char-img-wrap">
+            <img src="assets/placeholders/pip-portrait.jpg" alt="墟林隐精灵皮普立绘" />
+            <span class="role-badge">墟林隐精灵 · 皮普</span>
+          </div>
+          <figcaption><span>皮普 Goldenwing</span><small>微光引路 · 幻光萌芽</small></figcaption>
+          <template class="char-detail-data">
+            <div class="char-image" data-label="角色立绘" data-src="assets/placeholders/pip-portrait.jpg"></div>
+            <div class="char-image" data-label="三视图" data-src="assets/placeholders/pip-turnaround.jpg"></div>
+            <div class="char-field" data-label="身份定位">废墟与古树间的隐精灵，微光引路者，掌握小型幻光与萌芽法术。</div>
+            <div class="char-field" data-label="性格特点">害羞、好奇，平时藏在透光叶隙、花瓣和苔藓阴影里；遇到善意者会先飞出一点微光试探，再带路；遇到恶意气息就隐匿进光影中；喜欢停在帽檐、肩头或花枝上。</div>
+            <div class="char-field" data-label="外形特征">浅金色卷曲短发，尖耳朵，棕色圆眼睛，脸颊带淡粉红晕；背后有两对半透明金色脉络翅膀，穿奶油色针织短衣，赤脚，整体身形小巧。</div>
+            <div class="char-field" data-label="种族">墟林隐精灵 · 光影一族</div>
+            <div class="char-field" data-label="性别">中性幼态</div>
+            <div class="char-field" data-label="技能">光影隐匿：混入阳光、叶片反光和苔藓阴影，在废墟角落几乎不可见；路径标记：振翅留下细小金色光点，标出安全通路、隐藏门洞或可休息的树洞；萌芽催醒：唤醒枯种子、花苞和苔藓新芽，用于确认土地是否还保有生机；小型幻光：制造短暂光斑、蝶影或微光幻象，迷惑追踪者，也可为夜间行动提供微弱照明；古代感应：对废墟中残留的古魔法、旧灵体和封存宝物有本能反应。</div>
+            <div class="char-field" data-label="服饰细节">奶油色针织短衣，赤脚；两对金色脉络半透明翅膀轻透有光感，身形小巧轻盈。</div>
+            <div class="char-field" data-label="名字含义">Pip 有“小种子、嫩芽”之意，贴合精灵小巧身形与萌芽法术。</div>
+            <div class="char-color-card" data-label="角色色卡">
+              <div class="char-color" data-name="奶油白" data-value="#f2ead9"></div>
+              <div class="char-color" data-name="金翼黄" data-value="#d8b46a"></div>
+              <div class="char-color" data-name="浅麦棕" data-value="#cfa97a"></div>
+              <div class="char-color" data-name="粉腮红" data-value="#ecc0b8"></div>
+            </div>
+            <div class="char-material" data-label="材质与纹理">短衣为松软针织毛线，翅膀半透明带金色脉络微光，皮肤细嫩，整体质感轻柔温暖。</div>
+            <div class="char-pattern" data-label="角色纹样">翅膀金色脉络沿翅骨延伸，配浅金卷发与奶油色衣着，是隐精灵的识别标志。</div>
+            <div class="char-slogan">跟着这点微光，我带你穿过废墟。</div>
+            <div class="char-voice" data-label="角色声音" data-src="assets/characters/voice.mp3"></div>
+          </template>
+          <span hidden>
+            <img src="assets/placeholders/pip-turnaround.jpg" alt="" />
+            <img src="assets/placeholders/pip-behind-1.jpg" alt="" />
+          </span>
+        </figure>
+        <figure class="card portrait char-card">
+          <div class="char-img-wrap">
+            <img src="assets/placeholders/deer-adult.jpg" alt="墟林牡鹿赫恩与幼鹿普里姆罗兹立绘" />
+            <span class="role-badge">墟林牡鹿 · 赫恩 &amp; 普里姆罗兹</span>
+          </div>
+          <figcaption><span>赫恩 Herne / 普里姆罗兹 Primrose</span><small>自然守护者 · 亲子相依</small></figcaption>
+          <template class="char-detail-data">
+            <div class="char-image" data-label="成年公鹿 · 赫恩" data-src="assets/placeholders/deer-adult.jpg"></div>
+            <div class="char-image" data-label="幼鹿 · 普里姆罗兹" data-src="assets/placeholders/deer-fawn.jpg"></div>
+            <div class="char-field" data-label="身份定位">赫恩是墟林成年公鹿与自然守护者；普里姆罗兹是赫恩身边的雌性幼鹿，二者亲子相依。</div>
+            <div class="char-field" data-label="性格特点">赫恩沉稳威严，习惯站在林缘或废墟高处观察整片林地；普里姆罗兹好奇、胆小却亲近善意者，喜欢跟在成年公鹿和队伍脚边。</div>
+            <div class="char-field" data-label="外形特征">赫恩体态偏大却精壮修长，暖棕灰皮毛干净利落，鹿角覆盖苔藓、细草与白粉色小花；普里姆罗兹体型小巧修长，短绒毛色同为暖棕灰，小茸角芽上生有少量苔藓和白粉色小花。</div>
+            <div class="char-field" data-label="种族">墟林牡鹿 · 林苑灵兽</div>
+            <div class="char-field" data-label="性别">赫恩（公）；普里姆罗兹（雌）</div>
+            <div class="char-field" data-label="技能">赫恩：以鹿角光环加速伤口愈合、恢复疲惫生物体力，踏过腐朽土地时缓慢净化土壤与植被，必要时以鹿角和体型保护幼鹿、同伴与林苑生物，并呼唤鸟兽协助侦查或撤离；普里姆罗兹：散发微弱暖意缓解小伤口、疲劳与惊惧，凭幼年鹿群记忆找到隐蔽小路、水源和安全角落，未来可继承成年公鹿的群体治疗能力。</div>
+            <div class="char-field" data-label="亲子关系">普里姆罗兹是赫恩的幼鹿，成年公鹿护佑幼鹿与队伍；幼鹿跟在身旁逐步学习林地生存，鹿角上的花与苔藓一脉相承。</div>
+            <div class="char-field" data-label="名字含义">Herne 源自英格兰民间传说中的角林猎灵，对应公鹿鹿角与森林守护者身份；Primrose 是古英语樱草花名，对应幼鹿茸角上的细碎小花。</div>
+            <div class="char-color-card" data-label="角色色卡">
+              <div class="char-color" data-name="暖棕灰" data-value="#8a6f5e"></div>
+              <div class="char-color" data-name="苔绿" data-value="#6f8a5a"></div>
+              <div class="char-color" data-name="花粉白" data-value="#f0ece2"></div>
+              <div class="char-color" data-name="粉花" data-value="#d9a7b8"></div>
+            </div>
+            <div class="char-material" data-label="材质与纹理">皮毛为短而顺的暖棕灰绒毛，鹿角附苔藓、细草与小花，蹄部坚实，整体温润有自然气息。</div>
+            <div class="char-pattern" data-label="角色纹样">鹿角上苔藓、细草与白粉色小花沿角骨生长，成年公鹿冠幅大、幼鹿茸角小，是牡鹿亲子的识别标志。</div>
+            <div class="char-slogan">鹿角覆花，守护这一片废墟的新生。</div>
+            <div class="char-voice" data-label="角色声音" data-src="assets/characters/voice.mp3"></div>
+          </template>
+          <span hidden>
+            <img src="assets/placeholders/deer-adult.jpg" alt="" />
+            <img src="assets/placeholders/deer-fawn.jpg" alt="" />
+          </span>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ============ 04 宣传视频 ============ -->
+    <section id="video" class="section">
+      <div class="section-head">
+        <div class="section-banner" id="bannerVideo">
+          <img src="assets/placeholders/banner-video-new.jpg" alt="宣传视频标题头图" />
+          <div class="banner-shade"></div>
+          <div class="banner-title">
+            <span class="num">04</span>
+            <h2>宣传视频</h2>
+            <p>用一段短片走进枯堡绿墟的废墟丛林。</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="video-wrap">
+        <iframe
+          src="https://player.bilibili.com/player.html?isOutside=true&aid=117853013479334&bvid=BV1i3SnzFE2U&cid=44803948851&p=1"
+          scrolling="no"
+          border="0"
+          frameborder="no"
+          framespacing="0"
+          allowfullscreen="true"
+          title="皮普的墟林漫步 · Pip's Wander Through the Verdant Wood"></iframe>
+        <span hidden><img src="assets/placeholders/video-poster.jpg" alt="" /></span>
+      </div>
+      <p class="note">
+        短片跟随墟林隐精灵皮普的脚步走进枯堡绿墟：这位卷毛尖耳、透明薄翼的小精灵担任队伍的向导，穿行覆满青苔藤蔓的残垣与古树聚落，途经紫蓝水泽与藤蔓栈道，探向废墟深处的微光小径。影片以柔和自然光与温暖色调，呈现世界观中林苑生物与遗迹共生的奇幻氛围。
+      </p>
+    </section>
+
+    <!-- ============ 05 角色营地（可点击 UI 界面） ============ -->
+    <section id="camp" class="section">
+      <div class="section-head">
+        <div class="section-banner" id="bannerCamp">
+          <img src="assets/placeholders/banner-world-new.jpg" alt="角色营地标题头图" />
+          <div class="banner-shade"></div>
+          <div class="banner-title">
+            <span class="num">05</span>
+            <h2>角色营地</h2>
+            <p>可点击的营地交互界面 · 按键文案待补充</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="camp-ui">
+        <img class="camp-bg" src="assets/placeholders/ui-witch-full.jpg" alt="角色营地界面" />
+
+        <!-- 标题栏活动名：文字叠加在原面板之上，不改动底图按钮像素 -->
+        <div class="camp-title-label" aria-label="活动：古墟翠影行">
+          <span class="ttl-cn">古墟翠影行</span>
+          <span class="ttl-en">Emerald Shadow Trail</span>
+        </div>
+
+        <!-- 左上角玩家信息：左侧椭圆徽章内同行显示等级 LV 80 与名字 Lucky；右侧宽面板横排四枚功能图标 -->
+        <div class="camp-profile" aria-label="玩家：Lucky">
+          <div class="pf-badge">
+            <span class="pf-level">LV 80</span>
+            <span class="pf-name">Lucky</span>
+          </div>
+          <div class="panel-icons" aria-hidden="true">
+            <img class="picon" src="assets/placeholders/ic-enter.png" alt="">
+            <img class="picon" src="assets/placeholders/ic-role.png" alt="">
+            <img class="picon" src="assets/placeholders/ic-rest.png" alt="">
+            <img class="picon" src="assets/placeholders/ic-start.png" alt="">
+          </div>
+        </div>
+
+        <!-- 左侧竖排按键：图标 + 文字为一个整体，统一居中对齐；叠加层，不改动底图按钮像素 -->
+        <div class="camp-side" aria-label="左侧功能按键">
+          <button class="hotspot" type="button" data-action="mail" style="left:1.6%; top:20.5%; width:10%; height:5%;" aria-label="邮件"></button>
+          <span class="side-label" style="left:1.6%; top:25.5%; width:10%;">邮件</span>
+          <button class="hotspot" type="button" data-action="task" style="left:1.6%; top:31.5%; width:10%; height:4%;" aria-label="任务"></button>
+          <span class="side-label" style="left:1.6%; top:35.5%; width:10%;">任务</span>
+          <button class="hotspot" type="button" data-action="store" style="left:1.6%; top:40.5%; width:10%; height:4%;" aria-label="仓库"></button>
+          <span class="side-label" style="left:1.6%; top:44.5%; width:10%;">仓库</span>
+          <button class="hotspot" type="button" data-action="coin" style="left:1.6%; top:51.0%; width:10%; height:4%;" aria-label="商店"></button>
+          <span class="side-label" style="left:1.6%; top:55.0%; width:10%;">商店</span>
+          <button class="hotspot" type="button" data-action="setting" style="left:1.6%; top:61.5%; width:10%; height:4%;" aria-label="设置"></button>
+          <span class="side-label" style="left:1.6%; top:65.5%; width:10%;">设置</span>
+        </div>
+
+        <!-- 透明热区：视觉完全沿用底图按钮，仅叠可点击层，颜色/透明度/形态/图标不做改动 -->
+        <div class="camp-hotspots" aria-label="营地交互按钮">
+          <button class="hotspot" type="button" data-action="profile" style="left:3%; top:3%; width:29%; height:11%;" aria-label="账号"></button>
+          <!-- 右侧功能组 -->
+          <button class="hotspot" type="button" data-action="title" style="left:59%; top:13%; width:37%; height:17%;" aria-label="标题栏"></button>
+          <button class="hotspot" type="button" data-action="enter" style="left:60.7%; top:38.8%; width:31.0%; height:11.2%;" aria-label="主按钮"></button>
+          <button class="hotspot" type="button" data-action="role" style="left:61.9%; top:53.5%; width:14.3%; height:12.0%;" aria-label="角色"></button>
+          <button class="hotspot" type="button" data-action="rest" style="left:78.0%; top:53.5%; width:10.8%; height:12.0%;" aria-label="休整"></button>
+          <button class="hotspot" type="button" data-action="start" style="left:60.9%; top:70.7%; width:28.1%; height:9.1%;" aria-label="开始"></button>
+        </div>
+
+        <!-- 按钮文案：顶部胶囊中英并列居中；左卡「家园」、右卡「编队」；底部胶囊「征集 / Summon」 -->
+        <div class="cta-labels" aria-hidden="true">
+          <div class="cta-main">
+            <span class="cta cta-en">Enter</span>
+            <span class="cta cta-cn">进入</span>
+          </div>
+          <div class="card-label card-home">家园</div>
+          <div class="card-label card-team">编队</div>
+          <div class="start-label">
+            <span class="start-cn">征集</span>
+            <span class="start-en">Summon</span>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ============ 联系作者（页面最后） ============ -->
+    <section id="contact" class="section contact-section">
+      <div class="author-contact">
+        <h3>联系作者</h3>
+        <p>喜欢这个世界？欢迎联系作者交流。</p>
+        <ul>
+          <li>作者：<strong>姚乐麒 · 24新媒体1班</strong></li>
+          <li>邮箱：<a href="mailto:3822268056@qq.com">3822268056@qq.com</a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>✦ 枯堡绿墟 · Witherburg Verdant Ruin ✦</p>
+  </footer>
+
+
+
+  <!-- 角色详情弹层：上方切换图片，右侧信息按钮，由 script.js 控制 -->
+  <div id="charModal" class="char-modal" hidden>
+    <button class="char-modal-close" aria-label="关闭">×</button>
+    <div class="char-modal-panel">
+      <div class="char-modal-media">
+        <div id="charImgTabs" class="char-img-tabs"></div>
+        <img id="charModalImg" class="char-modal-img" src="" alt="" />
+        <p id="charImgLabel" class="char-img-label"></p>
+        <!-- 角色色卡：放在立绘侧下方，打开详情即可看到 -->
+        <div id="charColorStrip" class="char-color-strip" hidden></div>
+      </div>
+      <div class="char-modal-side">
+        <h3 id="charModalName"></h3>
+        <p id="charModalRole" class="char-modal-role"></p>
+        <div class="char-slogan-row">
+          <blockquote id="charSlogan" class="char-slogan" hidden></blockquote>
+          <div id="charVoiceWrap" class="char-voice-wrap" hidden>
+            <button id="charVoiceBtn" class="char-voice-btn" type="button">▶ 听角色的声音</button>
+            <audio id="charVoiceAudio" preload="none"></audio>
+          </div>
+        </div>
+        <div id="charInfoTabs" class="char-info-tabs"></div>
+        <div id="charInfoBody" class="char-info-body"></div>
+        <!-- 创作花絮：放在详情最底部，卡片写了 data-behind 时显示一个可展开的按钮 -->
+        <details class="work-behind" id="charBehind" hidden>
+          <summary class="work-behind-label">✦ 创作花絮</summary>
+          <p class="work-behind-text" id="charBehindText"></p>
+          <div id="charBehindImgs" class="lightbox-behind-imgs" hidden></div>
+        </details>
+      </div>
+    </div>
+  </div>
+
+  <!-- 点击图片放大的弹层，由 script.js 控制 -->
+  <div id="lightbox" class="lightbox" hidden>
+    <button class="lightbox-close" aria-label="关闭">×</button>
+    <div class="lightbox-inner">
+      <img id="lightbox-img" src="" alt="" />
+      <div class="lightbox-info">
+        <p id="lightbox-cap"></p>
+        <p id="lightbox-desc" class="lightbox-desc" hidden></p>
+        <div id="lightbox-keywords" class="lightbox-keywords" hidden></div>
+        <!-- 当前作品写了创作花絮时，点开大图后显示一个可展开的按钮 -->
+        <details class="work-behind" id="lightboxBehind" hidden>
+          <summary class="work-behind-label">✦ 创作花絮</summary>
+          <p class="work-behind-text" id="lightboxBehindText"></p>
+          <div id="lightboxBehindImgs" class="lightbox-behind-imgs" hidden></div>
+        </details>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+  <script>
+    /* 隐藏平台注入的评论浮层及其右下角「豆包 AI 生成」角标（角标位于注入的 shadow DOM 内，需脚本遍历移除） */
+    (function () {
+      function scrub(root) {
+        if (!root) return;
+        try {
+          root.querySelectorAll('.ccm-header-watermark-brand, .ccm-header-watermark, .ccm-header-restore, .ccm-header').forEach(function (n) {
+            n.style.display = 'none';
+          });
+          root.querySelectorAll('img').forEach(function (img) {
+            var label = (img.alt || '') + ' ' + (img.title || '') + ' ' + (img.getAttribute('aria-label') || '');
+            if (/AI 生成|AI生成|豆包|Generated by Doubao/i.test(label)) { img.style.display = 'none'; }
+          });
+          root.querySelectorAll('*').forEach(function (n) {
+            if (n.shadowRoot) scrub(n.shadowRoot);
+          });
+        } catch (e) {}
+      }
+      function run() {
+        scrub(document);
+        document.querySelectorAll('[data-miaoda-overlay]').forEach(function (e) {
+          if (e.shadowRoot) scrub(e.shadowRoot);
+        });
+      }
+      if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', run);
+      else run();
+      new MutationObserver(run).observe(document.documentElement, { childList: true, subtree: true });
+      setInterval(run, 1500);
+    })();
+  </script>
+</body>
+</html>
